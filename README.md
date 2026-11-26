@@ -22,3 +22,8 @@ Mini-project phân tích dữ liệu nhân sự dựa trên bộ dữ liệu **I
 - **Phòng ban & chức danh:** Phòng **Sales** có tỷ lệ nghỉ việc cao nhất (**20,63%**), nổi bật nhất ở vị trí **Sales Representative** (**39,76%**).
 - **Thu nhập & thâm niên:** Nhóm lương **< 3.000/tháng** ghi nhận tỷ lệ nghỉ việc **28,6%**; nhóm thâm niên **< 2 năm** có tỷ lệ nghỉ việc cao nhất (**34,88%**), sau đó giảm dần khi gắn bó lâu hơn.
 - **Đề xuất hành động:** Rà soát lại cơ chế lương, hoa hồng và KPI cho đội ngũ *Sales Representative* cũng như nhóm thu nhập thấp; tăng cường đào tạo hội nhập (*onboarding*) và kèm cặp (*mentoring*) trong 2 năm đầu tiên.
+  
+## 5. Hướng dẫn xem & sử dụng file
+- **Xem nhanh trực quan:** Xem ảnh giao diện ở mục *2. Giao diện Dashboard* hoặc mở trực tiếp sheet **`Dashboard`** trong file Excel.
+- **Tải & mở file Excel:** Vào thư mục `HR-Analytics-Excel-Dashboard`, bấm vào file `HR_Analytics_Attrition_Dashboard.xlsx` rồi chọn **Download** (hoặc **View raw**), sau đó mở bằng Microsoft Excel (nên dùng Excel bản có hỗ trợ đầy đủ **Power Query** và **Slicer** để thao tác mượt nhất).
+- **Trải nghiệm tương tác:** Bấm vào các nút trên cụm **Slicer** (`Department`, `JobRole`, `Tenure_Group`, `OverTime`, `Gender`) để lọc dữ liệu động trên các biểu đồ Pivot; bấm biểu tượng phễu có dấu gạch chéo ở góc trên mỗi Slicer để xóa bộ lọc và quay về trạng thái ban đầu.
